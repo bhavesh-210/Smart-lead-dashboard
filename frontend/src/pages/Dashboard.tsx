@@ -1,6 +1,6 @@
 import { useState, useEffect, useContext, FormEvent } from 'react';
 import { AuthContext } from '../context/AuthContext';
-import { Lead, PaginatedResponse } from '../types';
+import { PaginatedResponse } from '../types';
 import LeadTable from '../components/LeadTable';
 import { useDebounce } from '../hooks/useDebounce';
 
